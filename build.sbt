@@ -32,7 +32,7 @@ lazy val root = (project in file("."))
     scalaVersion                           := scala3,
     crossScalaVersions                     := Seq(scala3, scala213, scala212),
     libraryDependencies += "org.scalameta" %% "munit"    % "1.3.6"  % Test,
-    libraryDependencies += "org.wiremock"   % "wiremock" % "3.13.2" % Test,
+    libraryDependencies += "org.wiremock"   % "wiremock" % "3.13.3" % Test,
     testFrameworks += new TestFramework("munit.Framework"),
     // DynoxideServerSuite spawns a subprocess (re-entering this same JVM) that needs the full
     // test classpath; `java.class.path` isn't reliable here since sbt loads the project via its
